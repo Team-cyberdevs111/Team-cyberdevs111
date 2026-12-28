@@ -6,7 +6,7 @@
   <img src="assets\cyberdevs.gif" width="100%" alt="CYBERDEVS" />
 </p>
 
-**Building, shipping, and dominating hackathons**
+**Building, Shipping, and Dominating Hackathons**
 
 B.Tech Students at **Netaji Subhash Engineering College (NSEC), Kolkata** · Class of '30
 
