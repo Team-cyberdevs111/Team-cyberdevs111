@@ -115,4 +115,4 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
 ## 📫 Get in Touch
 
 Have a hackathon invite, collaboration idea, or just want to connect?  
-Reach out to us at **[cyberdevs11@gmail.com](mailto:cyberdevs11@gmail.com)**.
+Reach out to us at **[cyberdevs11@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com)**.
