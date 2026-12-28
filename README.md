@@ -17,15 +17,15 @@ B.Tech Students at **Netaji Subhash Engineering College (NSEC), Kolkata** · Cla
 
 </div>
 
----
 
-## 👋 About Us
+
+##  <img src="assets\makima1.png" alt="makima" width = 60> ***About Us***
 
 We are **Team Cyberdevs**, a four-member engineering squad from **Netaji Subhash Engineering College (Kolkata)** focused on building impactful software, competing in hackathons, and tackling real-world engineering challenges.
 
 ---
 
-## 👥 Team Members
+##  <img src="assets\cyberdevs.png" alt="makima" width = 40> ***Team Members***
 
 | Name | GitHub | Linkedin |
 | :--- | :--- | :--- |
@@ -35,7 +35,12 @@ We are **Team Cyberdevs**, a four-member engineering squad from **Netaji Subhash
 | **Souhardya Karmakar** | [@souhardyakarmakar](https://github.com/souhardyakarmakar) | [@souhardya_karmakar](https://www.linkedin.com/in/souhardya-karmakar-646a21451) |
 ---
 
-## 🚀 Featured Project
+## <img src="assets\makima2.png" alt="makima" width = 40> ***Featured Projects***
+
+
+ <a href="https://github.com/Team-cyberdevs111/FRENCH-CAT">
+        <img src="assets\French_cat.png" alt="Project LUCY" width="20%" />
+      </a>
 
 ### [FRENCH-CAT](https://github.com/Team-cyberdevs111/FRENCH-CAT)
 > **Prompt Injection & Jailbreak Detection Engine**
