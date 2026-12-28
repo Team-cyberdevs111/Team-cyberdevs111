@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Team Cyberdevs
+# Team Cyberdevs
 
 <p align="center">
   <img src="cyberdevs.gif" width="100%" alt="CYBERDEVS" />
