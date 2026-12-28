@@ -120,7 +120,7 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
   </table>
 </div>
 
-## 📫 Get in Touch
+## <img src="assets\chainsaw man.png" alt="makima" width = 50> Get in Touch
 
 **Have a Hackathon invite, Collaboration idea, or just want to connect?** 
 Reach out to us at **[cyberdevs11@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com)**.
