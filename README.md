@@ -6,7 +6,7 @@
 
 B.Tech Students at **Netaji Subhash Engineering College (NSEC), Kolkata** · Class of '30
 
-[![Email](https://img.shields.io/badge/Email-cyberdevs11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cyberdevs11@gmail.com)
+[![Email](https://img.shields.io/badge/Email-cyberdevs11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Team--cyberdevs111-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Team-cyberdevs111)
 
 *`#NotBornToBeMid`*
@@ -114,5 +114,5 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
 
 ## 📫 Get in Touch
 
-Have a hackathon invite, collaboration idea, or just want to connect?  
+**Have a Hackathon invite, Collaboration idea, or just want to connect?** 
 Reach out to us at **[cyberdevs11@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com)**.
