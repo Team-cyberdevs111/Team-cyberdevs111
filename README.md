@@ -2,6 +2,10 @@
 
 # ⚡ Team Cyberdevs
 
+<p align="center">
+  <img src="cyberdevs.gif" width="100%" alt="CYBERDEVS" />
+</p>
+
 **Building, shipping, and dominating hackathons**
 
 B.Tech Students at **Netaji Subhash Engineering College (NSEC), Kolkata** · Class of '30
