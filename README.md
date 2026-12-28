@@ -42,7 +42,6 @@ We are **Team Cyberdevs**, a four-member engineering squad from **Netaji Subhash
         <img src="assets\French_cat.png" alt="Project LUCY" width="20%" />
       </a>
 
-### [FRENCH-CAT](https://github.com/Team-cyberdevs111/FRENCH-CAT)
 > **Prompt Injection & Jailbreak Detection Engine**
 
 FRENCH-CAT inspects prompts for injection and jailbreak attempts before they reach a language model. Use the web dashboard to investigate suspicious prompts or integrate the FastAPI service directly into your application pipeline.
@@ -51,7 +50,7 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
 
 ---
 
-## 💻 Tech Stack
+## <img src="assets\reze1.png" alt="makima" width = 50> ***Tech Stack***
 
 **Languages**  
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
@@ -101,7 +100,7 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
 
 ---
 
-## 📊 GitHub Stats
+## <img src="assets\power1.png" alt="makima" width = 50> ***GitHub Stats***
 
 <div align="center">
   <table>
@@ -125,3 +124,5 @@ FRENCH-CAT inspects prompts for injection and jailbreak attempts before they rea
 
 **Have a Hackathon invite, Collaboration idea, or just want to connect?** 
 Reach out to us at **[cyberdevs11@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com)**.
+
+[![email](https://skillicons.dev/icons?i=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=cyberdevs11@gmail.com) 
