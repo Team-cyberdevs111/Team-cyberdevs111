@@ -1,14 +1,6 @@
 <div align="center">
 
-<<<<<<< HEAD
 #  Team Cyberdevs
-=======
-# Team Cyberdevs
-
-<p align="center">
-  <img src="cyberdevs.gif" width="100%" alt="CYBERDEVS" />
-</p>
->>>>>>> 671439b9d5e6d947a63951938104eac47c7619b3
 
 <p align="center">
   <img src="assets\cyberdevs.gif" width="100%" alt="CYBERDEVS" />
