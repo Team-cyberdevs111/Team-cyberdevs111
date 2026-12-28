@@ -1,6 +1,10 @@
 <div align="center">
 
-# ⚡ Team Cyberdevs
+#  Team Cyberdevs
+
+<p align="center">
+  <img src="assets\cyberdevs.gif" width="100%" alt="CYBERDEVS" />
+</p>
 
 **Building, shipping, and dominating hackathons**
 
