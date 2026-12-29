@@ -30,7 +30,7 @@ We are **Team Cyberdevs**, a four-member engineering squad from **Netaji Subhash
 | Name | GitHub | Linkedin |
 | :--- | :--- | :--- |
 | **Niladri Pal** | [@RipperdocNiladri](https://github.com/RipperdocNiladri) | [@Niladri_Pal](https://www.linkedin.com/in/niladri-pal-7262893a9) 
-| **Debraj Pal** | [@Debraj-Pal](https://github.com/Debraj-Pal) | [@Debraj_Pal](https://www.linkedin.com/in/debraj-pal-020403376) |
+| **Debraj Pal** | [@Debraj-Pal](https://github.com/Debraj-Pal) | [@Debraj](https://www.linkedin.com/in/debraj-pal-020403376) |
 | **Debartha Saha** | [@SHIRO7ONI](https://github.com/SHIRO7ONI) | [@Debartha_Saha](https://www.linkedin.com/in/debartha-saha-492ab6293) |
 | **Souhardya Karmakar** | [@souhardyakarmakar](https://github.com/souhardyakarmakar) | [@souhardya_karmakar](https://www.linkedin.com/in/souhardya-karmakar-646a21451) |
 ---
