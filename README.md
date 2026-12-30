@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Team Cyberdevs
+#  TEAM CYBERDEVS
 
 <p align="center">
   <img src="assets\cyberdevs.gif" width="100%" alt="CYBERDEVS" />
@@ -45,8 +45,6 @@ We are **Team Cyberdevs**, a four-member engineering squad from **Netaji Subhash
 > **Prompt Injection & Jailbreak Detection Engine**
 
 FRENCH-CAT inspects prompts for injection and jailbreak attempts before they reach a language model. Use the web dashboard to investigate suspicious prompts or integrate the FastAPI service directly into your application pipeline.
-
-- **Stack:** TypeScript · FastAPI
 
 ---
 
